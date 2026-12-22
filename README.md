@@ -39,17 +39,12 @@ My flagship project: a production-style, **Arabic RTL-first** full-stack web pla
 
 #### High-Level Architecture
 
-```mermaid
-flowchart LR
-    Client["Web Client (Desktop & Mobile)"] --> Proxy["Nginx Reverse Proxy"]
-    Proxy --> FE["Nuxt 4 / Vue 3 Frontend (RTL)"]
-    Proxy --> API["Laravel 13 REST API (Auth & RBAC)"]
-    API --> DB[("PostgreSQL 18")]
-    API --> Worker["Queue Worker"]
-    Scheduler["Task Scheduler"] --> Worker
-    Worker --> DB
-    API --> PDF["Document Rendering Service"]
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/maeen-architecture-dark.svg">
+    <img src="./assets/maeen-architecture-light.svg" alt="Maeen High-Level System Architecture" width="100%">
+  </picture>
+</p>
 
 #### System Design & Engineering Highlights
 - **Layered Modular Monolith:** Strict separation of concerns on the backend (`Request Validation → Controller → Domain Action/Service → Model → API Resource`) and frontend (`Pages → Feature Modules → Composables → API Client`), keeping business logic testable and isolated from transport/UI layers.
