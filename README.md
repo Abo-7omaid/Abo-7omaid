@@ -28,12 +28,13 @@ Computer Science student and **full-stack software engineer** focused on **syste
 
 My flagship project: a production-style, **Arabic RTL-first** full-stack web platform built around real-world multi-role marketplace workflows. *(Source code and proprietary feature details are kept private; highlights below focus on architecture and engineering practices.)*
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/maeen-home-dark.png">
-    <img src="./assets/maeen-home-light.png" alt="Maeen Homepage — Desktop Preview" width="90%">
-  </picture>
-</p>
+| Desktop — Dark Theme | Desktop — Light Theme |
+| :---: | :---: |
+| <img src="./assets/maeen-home-dark.png" alt="Maeen Desktop Homepage — Dark Theme" width="100%"> | <img src="./assets/maeen-home-light.png" alt="Maeen Desktop Homepage — Light Theme" width="100%"> |
+
+| Mobile RTL — Dark Theme | Mobile RTL — Light Theme |
+| :---: | :---: |
+| <img src="./assets/maeen-mobile-dark.png" alt="Maeen Mobile Homepage — Dark Theme" width="230"> | <img src="./assets/maeen-mobile-light.png" alt="Maeen Mobile Homepage — Light Theme" width="230"> |
 
 **Core Stack:** `Laravel 13` · `PHP 8.3+/8.4` · `Nuxt 4` · `Vue 3 (JavaScript)` · `PostgreSQL 18` · `Docker Compose` · `Nginx` · `GitHub Actions`
 
