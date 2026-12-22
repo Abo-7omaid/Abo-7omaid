@@ -55,10 +55,18 @@ My flagship project: a production-style, **Arabic RTL-first** full-stack web pla
 - **Decoupled Operations & Deployment:** **7-container Docker Compose** architecture separating the reverse proxy, frontend, API, database migration job, background queue worker, and scheduled tasks—complete with service healthchecks.
 - **Frontend Craft & Accessibility:** Component-driven **Nuxt 4 / Vue 3** SPA using native CSS design tokens, responsive mobile-first RTL layouts (dark & light themes), and consistent loading, empty, and error states across every view.
 
-#### Testing, CI/CD & Documentation
+#### Testing, CI/CD & Documentation-First Engineering
 - **Automated Testing:** Dedicated **backend (PHPUnit — 50+ test suites)** and **frontend (Node test runner — 45+ test files)** covering authorization boundaries, workflow transitions, data integrity, and UI logic, including isolated PostgreSQL test verification.
 - **CI Quality Gates:** **GitHub Actions** pipeline running automated documentation consistency checks, linting/formatting checks, and backend/frontend test suites on every push and pull request.
-- **Documentation-First Engineering:** **50+ structured Markdown docs** covering system architecture, API specifications, database conventions, engineering decision records (ADRs), security practices, and operational runbooks.
+- **114 Markdown Documentation Files (CI-verified):** Treated as a first-class deliverable alongside code—governed by a formal documentation policy and automated link/sync checks so docs never drift out of date:
+
+| Documentation Area | Count | Focus |
+| :--- | :---: | :--- |
+| **Central Guides (`docs/`)** | **61** *(7,400+ lines)* | Architecture, API specs, database conventions, security, SEO, ADRs, product specs & operational runbooks *(plus 7 SRS artifacts)* |
+| **Frontend Feature Guides** | **28** | Co-located READMEs per feature/layer explaining UI responsibilities, flows & tests |
+| **Backend Module Guides** | **22** | Co-located READMEs per domain module covering boundaries, request paths & invariants |
+| **Root Engineering Guides** | **3** | Onboarding, setup & mandatory engineering standards |
+| **Total Markdown Docs** | **114** | Verified automatically in CI (`documentation-and-scripts` job) |
 
 ---
 
