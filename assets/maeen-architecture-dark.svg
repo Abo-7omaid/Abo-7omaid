@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 310" width="920" height="310" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#6E7681"/>
+    </marker>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#D6454E"/>
+    </marker>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="1" y="1" width="918" height="308" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Header strip -->
+  <text x="28" y="34" fill="#E6EDF3" font-size="14" font-weight="700" letter-spacing="0.2">Maeen — High-Level System Architecture</text>
+  <rect x="706" y="18" width="186" height="22" rx="11" fill="#21262D" stroke="#30363D" stroke-width="1"/>
+  <text x="799" y="33" fill="#8B949E" font-size="10.5" font-weight="600" text-anchor="middle">7-Container Docker Compose</text>
+
+  <!-- Docker boundary -->
+  <rect x="195" y="54" width="698" height="232" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <text x="210" y="73" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="0.4">CONTAINERIZED PLATFORM BOUNDARY</text>
+
+  <!-- Client Node -->
+  <rect x="24" y="130" width="136" height="76" rx="10" fill="#1C2128" stroke="#383F48" stroke-width="1.4"/>
+  <rect x="24" y="130" width="136" height="4" rx="2" fill="#D6454E"/>
+  <text x="92" y="160" fill="#E6EDF3" font-size="13" font-weight="700" text-anchor="middle">Web Client</text>
+  <text x="92" y="179" fill="#8B949E" font-size="10.5" text-anchor="middle">Desktop &amp; Mobile</text>
+  <text x="92" y="194" fill="#8B949E" font-size="10.5" text-anchor="middle">Arabic RTL UI</text>
+
+  <!-- Nginx Proxy -->
+  <rect x="218" y="130" width="130" height="76" rx="10" fill="#1C2128" stroke="#D6454E" stroke-width="1.4"/>
+  <text x="283" y="160" fill="#E6EDF3" font-size="13" font-weight="700" text-anchor="middle">Nginx</text>
+  <text x="283" y="179" fill="#8B949E" font-size="10.5" text-anchor="middle">Reverse Proxy</text>
+  <text x="283" y="194" fill="#8B949E" font-size="10" text-anchor="middle">Routing &amp; Healthchecks</text>
+
+  <!-- Frontend -->
+  <rect x="404" y="90" width="180" height="70" rx="10" fill="#1C2128" stroke="#383F48" stroke-width="1.4"/>
+  <text x="494" y="116" fill="#E6EDF3" font-size="13" font-weight="700" text-anchor="middle">Nuxt 4 / Vue 3 SPA</text>
+  <text x="494" y="134" fill="#8B949E" font-size="10.5" text-anchor="middle">Plain JS · Native CSS Tokens</text>
+  <text x="494" y="149" fill="#8B949E" font-size="10" text-anchor="middle">Light / Dark · RTL-First</text>
+
+  <!-- Backend API -->
+  <rect x="404" y="178" width="180" height="84" rx="10" fill="#1C2128" stroke="#D6454E" stroke-width="1.4"/>
+  <rect x="404" y="178" width="180" height="22" rx="9" fill="#3A1B1E"/>
+  <text x="494" y="193" fill="#D6454E" font-size="9.5" font-weight="700" text-anchor="middle" letter-spacing="0.4">MODULAR MONOLITH</text>
+  <text x="494" y="216" fill="#E6EDF3" font-size="13" font-weight="700" text-anchor="middle">Laravel 13 REST API</text>
+  <text x="494" y="234" fill="#8B949E" font-size="10.5" text-anchor="middle">Sanctum Auth · CSRF · RBAC</text>
+  <text x="494" y="249" fill="#8B949E" font-size="10" text-anchor="middle">Actions · Services · Policies</text>
+
+  <!-- PostgreSQL DB -->
+  <g transform="translate(652, 86)">
+    <ellipse cx="106" cy="14" rx="104" ry="12" fill="#1E2631" stroke="#4C7AA8" stroke-width="1.4"/>
+    <path d="M 2 14 L 2 62 A 104 12 0 0 0 210 62 L 210 14" fill="#1E2631" stroke="#4C7AA8" stroke-width="1.4"/>
+    <ellipse cx="106" cy="14" rx="104" ry="12" fill="#1E2631" stroke="#4C7AA8" stroke-width="1.4"/>
+    <text x="106" y="42" fill="#E6EDF3" font-size="12.5" font-weight="700" text-anchor="middle">PostgreSQL 18</text>
+    <text x="106" y="59" fill="#8B949E" font-size="10" text-anchor="middle">55 Migrations · Locking &amp; Integrity</text>
+  </g>
+
+  <!-- Queue Worker -->
+  <rect x="652" y="176" width="102" height="50" rx="8" fill="#1C2128" stroke="#383F48" stroke-width="1.3"/>
+  <text x="703" y="198" fill="#E6EDF3" font-size="11.2" font-weight="700" text-anchor="middle">Queue Worker</text>
+  <text x="703" y="213" fill="#8B949E" font-size="9.5" text-anchor="middle">Async Jobs</text>
+
+  <!-- Scheduler -->
+  <rect x="768" y="176" width="102" height="50" rx="8" fill="#1C2128" stroke="#383F48" stroke-width="1.3"/>
+  <text x="819" y="198" fill="#E6EDF3" font-size="11.2" font-weight="700" text-anchor="middle">Scheduler</text>
+  <text x="819" y="213" fill="#8B949E" font-size="9.5" text-anchor="middle">Timed Tasks</text>
+
+  <!-- Document Service -->
+  <rect x="652" y="236" width="218" height="36" rx="8" fill="#1C2128" stroke="#383F48" stroke-width="1.3"/>
+  <text x="761" y="258" fill="#E6EDF3" font-size="11" font-weight="600" text-anchor="middle">PDF Document Rendering Service</text>
+
+  <!-- Arrows -->
+  <path d="M 160 168 L 214 168" fill="none" stroke="#D6454E" stroke-width="1.8" marker-end="url(#arrowAccent)"/>
+  <text x="187" y="159" fill="#8B949E" font-size="9.5" text-anchor="middle">HTTPS</text>
+
+  <path d="M 348 156 L 376 156 L 376 125 L 400 125" fill="none" stroke="#6E7681" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 348 180 L 376 180 L 376 220 L 400 220" fill="none" stroke="#D6454E" stroke-width="1.6" marker-end="url(#arrowAccent)"/>
+
+  <path d="M 584 196 L 612 196 L 612 122 L 648 122" fill="none" stroke="#6E7681" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 584 218 L 624 218 L 624 201 L 648 201" fill="none" stroke="#6E7681" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 584 254 L 648 254" fill="none" stroke="#6E7681" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <path d="M 768 201 L 757 201" fill="none" stroke="#6E7681" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <path d="M 703 176 L 703 162" fill="none" stroke="#6E7681" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arrow)"/>
+</svg>
